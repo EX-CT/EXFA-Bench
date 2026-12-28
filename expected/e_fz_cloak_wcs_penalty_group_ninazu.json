@@ -43,7 +43,7 @@
   "res.shield.explosive": 0.5,
   "res.shield.kinetic": 0.6,
   "res.shield.thermal": 0.8,
-  "scan_resolution": 33.93,
+  "scan_resolution": 35.1825217837402,
   "scan_strength": 79.2,
   "signature_radius": 10600.0,
   "stank.armor": 0,

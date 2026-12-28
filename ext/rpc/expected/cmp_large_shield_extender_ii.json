@@ -76,6 +76,15 @@
      "signatureRadiusAdd": 20.0
     },
     "type_id": 31932
+   },
+   {
+    "attributes": {
+     "capacityBonus": 2750.0,
+     "cpu": 40.0,
+     "power": 155.0,
+     "signatureRadiusAdd": 15.0
+    },
+    "type_id": 98828
    }
   ]
  },

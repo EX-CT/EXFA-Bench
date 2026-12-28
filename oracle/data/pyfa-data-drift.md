@@ -6,6 +6,11 @@ the pipeline keeps CCP's data and the difference is recorded here. Machine-reada
 [`pyfa-data-drift.json`](pyfa-data-drift.json). Oracle comparisons and fuzzers should load that file (or copy its
 entries) and treat matching diffs as expected, not as engine bugs.
 
+## Current state (2026-12-27)
+Pyfa v2.71.0 (data build **3798390**) against dataset 3857798: only `t3c-max-subsystems` is left. The Paladin / Golem
+agility and remote capacitor impedance entries below are resolved, because Pyfa's data now has them. The rest of this page
+is the history for Pyfa v2.69.0 vs SDE 3569502.
+
 ## How it was checked (2026-10-03)
 - Re-downloaded CCP SDE zips 3532181 and 3569502 from developers.eveonline.com and compared every
   `typeDogma` value with Pyfa `eve.db`, Pyfa `staticdata/fsd_built` and dataset 3569502.

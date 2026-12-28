@@ -5299,6 +5299,114 @@
   "pyfa_type": "'passive'",
   "unverified37": false
  },
+ "eff_12925_shipLargeLaserRangeBonusABC3": {
+  "affectees": [
+   460
+  ],
+  "carrier": 95629,
+  "carrier_name": "Oracle Navy Issue",
+  "carriers": 1,
+  "category": 0,
+  "effect": "shipLargeLaserRangeBonusABC3",
+  "effect_id": 12925,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12926_shipBonusArmorPlateMassGBC3": {
+  "affectees": [
+   11279
+  ],
+  "carrier": 95631,
+  "carrier_name": "Talos Navy Issue",
+  "carriers": 1,
+  "category": 0,
+  "effect": "shipBonusArmorPlateMassGBC3",
+  "effect_id": 12926,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12927_shipBonusLargeHybridTurretHybridFallOffGBC1": {
+  "affectees": [
+   571
+  ],
+  "carrier": 95631,
+  "carrier_name": "Talos Navy Issue",
+  "carriers": 1,
+  "category": 0,
+  "effect": "shipBonusLargeHybridTurretHybridFallOffGBC1",
+  "effect_id": 12927,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12928_shipBonusMWDSignatureRadiusMBC3": {
+  "affectees": [
+   434
+  ],
+  "carrier": 95632,
+  "carrier_name": "Tornado Fleet Issue",
+  "carriers": 1,
+  "category": 0,
+  "effect": "shipBonusMWDSignatureRadiusMBC3",
+  "effect_id": 12928,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12932_shipRoleBonusAttackBattlecruiserLargeMissilePowerFittingBonu": {
+  "affectees": [
+   13320,
+   503
+  ],
+  "carrier": 95630,
+  "carrier_name": "Naga Navy Issue",
+  "carriers": 1,
+  "category": 0,
+  "effect": "shipRoleBonusAttackBattlecruiserLargeMissilePowerFittingBonus",
+  "effect_id": 12932,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12933_shipRoleBonusAttackBattlecruiserLargeMissileCPUFittingBonus": {
+  "affectees": [
+   13320,
+   503
+  ],
+  "carrier": 95630,
+  "carrier_name": "Naga Navy Issue",
+  "carriers": 1,
+  "category": 0,
+  "effect": "shipRoleBonusAttackBattlecruiserLargeMissileCPUFittingBonus",
+  "effect_id": 12933,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12934_shipBonusCruiseMissileAndTorpedoKineticCBC1": {
+  "affectees": [
+   202,
+   267
+  ],
+  "carrier": 95630,
+  "carrier_name": "Naga Navy Issue",
+  "carriers": 1,
+  "category": 0,
+  "effect": "shipBonusCruiseMissileAndTorpedoKineticCBC1",
+  "effect_id": 12934,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
  "eff_12940_capNeedBonusEffectLasersOnline": {
   "affectees": [
    450
@@ -5314,6 +5422,139 @@
   "pyfa_type": "'passive'",
   "unverified37": false
  },
+ "eff_12949_shipLaserDamagePirateAttackBattlecruiser": {
+  "affectees": [
+   460
+  ],
+  "carrier": 95741,
+  "carrier_name": "Akoman",
+  "carriers": 1,
+  "category": 0,
+  "effect": "shipLaserDamagePirateAttackBattlecruiser",
+  "effect_id": 12949,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12950_shipBloodRaiderEnergyNeutralizerNosferatuTransferAmountBonus": {
+  "affectees": [
+   530,
+   533
+  ],
+  "carrier": 95741,
+  "carrier_name": "Akoman",
+  "carriers": 1,
+  "category": 0,
+  "effect": "shipBloodRaiderEnergyNeutralizerNosferatuTransferAmountBonusABC1",
+  "effect_id": 12950,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12951_shipBloodRaiderEnergyNeutralizerNosferatuOptimalRangeBonusAB": {
+  "affectees": [
+   530,
+   533
+  ],
+  "carrier": 95741,
+  "carrier_name": "Akoman",
+  "carriers": 1,
+  "category": 0,
+  "effect": "shipBloodRaiderEnergyNeutralizerNosferatuOptimalRangeBonusABC2",
+  "effect_id": 12951,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12963_rigSetAmarrNavyBonusModAddSetRigGroup": {
+  "affectees": [
+   96130
+  ],
+  "carrier": 15685,
+  "carrier_name": "Imperial Navy Thermal Coating",
+  "carriers": 68,
+  "category": 0,
+  "effect": "rigSetAmarrNavyBonusModAddSetRigGroup",
+  "effect_id": 12963,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'offline'",
+  "unverified37": false
+ },
+ "eff_12964_rigSetCaldariNavyBonusModAddSetRigGroup": {
+  "affectees": [
+   96139
+  ],
+  "carrier": 15675,
+  "carrier_name": "Caldari Navy Co-Processor",
+  "carriers": 51,
+  "category": 0,
+  "effect": "rigSetCaldariNavyBonusModAddSetRigGroup",
+  "effect_id": 12964,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'offline'",
+  "unverified37": false
+ },
+ "eff_12965_rigSetGallenteNavyBonusModAddSetRigGroup": {
+  "affectees": [
+   95809
+  ],
+  "carrier": 15677,
+  "carrier_name": "Federation Navy Co-Processor",
+  "carriers": 65,
+  "category": 0,
+  "effect": "rigSetGallenteNavyBonusModAddSetRigGroup",
+  "effect_id": 12965,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'offline'",
+  "unverified37": false
+ },
+ "eff_12966_rigSetMinmatarFleetBonusModAddSetRigGroup": {
+  "affectees": [
+   96136
+  ],
+  "carrier": 15683,
+  "carrier_name": "Republic Fleet Ballistic Control System",
+  "carriers": 75,
+  "category": 0,
+  "effect": "rigSetMinmatarFleetBonusModAddSetRigGroup",
+  "effect_id": 12966,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'offline'",
+  "unverified37": false
+ },
+ "eff_12968_rigHybridWeaponDamageMultiplyPostPercent": {
+  "affectees": [],
+  "carrier": 95809,
+  "carrier_name": "Small Federation Navy Synchronizer",
+  "carriers": 6,
+  "category": 0,
+  "effect": "rigHybridWeaponDamageMultiplyPostPercent",
+  "effect_id": 12968,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12969_gallenteRigSetBonusEffectmodAdd": {
+  "affectees": [],
+  "carrier": 95809,
+  "carrier_name": "Small Federation Navy Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "gallenteRigSetBonusEffectmodAdd",
+  "effect_id": 12969,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
  "eff_12975_skillConduitPassengerBonusModAddPassive": {
   "affectees": [],
   "carrier": 83094,
@@ -5324,6 +5565,437 @@
   "effect_id": 12975,
   "handler_only": false,
   "how": "skill",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12978_rigDrawbackReductionModuleSet": {
+  "affectees": [],
+  "carrier": 96100,
+  "carrier_name": "Synchronization Rigging",
+  "carriers": 2,
+  "category": 0,
+  "effect": "rigDrawbackReductionModuleSet",
+  "effect_id": 12978,
+  "handler_only": false,
+  "how": "skill",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12980_rigEnergyWeaponDamageMultiplyPostPercent": {
+  "affectees": [],
+  "carrier": 96130,
+  "carrier_name": "Small Imperial Navy Synchronizer",
+  "carriers": 9,
+  "category": 0,
+  "effect": "rigEnergyWeaponDamageMultiplyPostPercent",
+  "effect_id": 12980,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12981_rigProjectileWeaponDamageMultiplyPostPercent": {
+  "affectees": [],
+  "carrier": 96136,
+  "carrier_name": "Small Republic Fleet Synchronizer",
+  "carriers": 6,
+  "category": 0,
+  "effect": "rigProjectileWeaponDamageMultiplyPostPercent",
+  "effect_id": 12981,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12982_amarrRigSetBonusEffectmodAdd": {
+  "affectees": [],
+  "carrier": 96130,
+  "carrier_name": "Small Imperial Navy Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "amarrRigSetBonusEffectmodAdd",
+  "effect_id": 12982,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12984_minmatarRigSetBonusEffectmodAdd": {
+  "affectees": [],
+  "carrier": 96136,
+  "carrier_name": "Small Republic Fleet Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "minmatarRigSetBonusEffectmodAdd",
+  "effect_id": 12984,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12985_caldariRigSetBonusEffectmodAdd": {
+  "affectees": [],
+  "carrier": 96139,
+  "carrier_name": "Small Caldari Navy Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "caldariRigSetBonusEffectmodAdd",
+  "effect_id": 12985,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12989_rigSetDarkBloodBonusModAddSetRigGroup": {
+  "affectees": [
+   96541
+  ],
+  "carrier": 13791,
+  "carrier_name": "Dark Blood Dual Heavy Pulse Laser",
+  "carriers": 65,
+  "category": 0,
+  "effect": "rigSetDarkBloodBonusModAddSetRigGroup",
+  "effect_id": 12989,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'offline'",
+  "unverified37": false
+ },
+ "eff_12990_rigSetTrueSanshaBonusModAddSetRigGroup": {
+  "affectees": [
+   96587
+  ],
+  "carrier": 13820,
+  "carrier_name": "True Sansha Dual Heavy Beam Laser",
+  "carriers": 83,
+  "category": 0,
+  "effect": "rigSetTrueSanshaBonusModAddSetRigGroup",
+  "effect_id": 12990,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'offline'",
+  "unverified37": false
+ },
+ "eff_12991_rigSetDreadGuristasBonusModAddSetRigGroup": {
+  "affectees": [
+   96696
+  ],
+  "carrier": 13865,
+  "carrier_name": "Dread Guristas 125mm Railgun",
+  "carriers": 54,
+  "category": 0,
+  "effect": "rigSetDreadGuristasBonusModAddSetRigGroup",
+  "effect_id": 12991,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'offline'",
+  "unverified37": false
+ },
+ "eff_12992_rigSetShadowSerpentisBonusModAddSetRigGroup": {
+  "affectees": [
+   96625
+  ],
+  "carrier": 13864,
+  "carrier_name": "Shadow Serpentis 125mm Railgun",
+  "carriers": 71,
+  "category": 0,
+  "effect": "rigSetShadowSerpentisBonusModAddSetRigGroup",
+  "effect_id": 12992,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'offline'",
+  "unverified37": false
+ },
+ "eff_12993_rigSetDominationBonusModAddSetRigGroup": {
+  "affectees": [
+   96723
+  ],
+  "carrier": 13773,
+  "carrier_name": "Domination 125mm Autocannon",
+  "carriers": 86,
+  "category": 0,
+  "effect": "rigSetDominationBonusModAddSetRigGroup",
+  "effect_id": 12993,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'offline'",
+  "unverified37": false
+ },
+ "eff_12996_rigNosferatuNeutralizerDrainAmountBonusPostPercentPassive": {
+  "affectees": [
+   530,
+   533
+  ],
+  "carrier": 96541,
+  "carrier_name": "Small Dark Blood Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "rigNosferatuNeutralizerDrainAmountBonusPostPercentPassive",
+  "effect_id": 12996,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12997_rigNosferatuNeutralizerOverloadAmountBonusPostPercentPassive": {
+  "affectees": [
+   530,
+   533
+  ],
+  "carrier": 96541,
+  "carrier_name": "Small Dark Blood Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "rigNosferatuNeutralizerOverloadAmountBonusPostPercentPassive",
+  "effect_id": 12997,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12998_rigNosferatuNeutralizerMaxRangeBonusPostPercentPassive": {
+  "affectees": [
+   530,
+   533
+  ],
+  "carrier": 96541,
+  "carrier_name": "Small Dark Blood Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "rigNosferatuNeutralizerMaxRangeBonusPostPercentPassive",
+  "effect_id": 12998,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_12999_rigNosferatuNeutralizerFalloffRangeBonusPostPercentPassive": {
+  "affectees": [
+   530,
+   533
+  ],
+  "carrier": 96541,
+  "carrier_name": "Small Dark Blood Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "rigNosferatuNeutralizerFalloffRangeBonusPostPercentPassive",
+  "effect_id": 12999,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13000_bloodRigSetBonusEffectmodAdd": {
+  "affectees": [],
+  "carrier": 96541,
+  "carrier_name": "Small Dark Blood Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "bloodRigSetBonusEffectmodAdd",
+  "effect_id": 13000,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13001_rigCapacitorRechargeTimeBonusPostPercentPassive": {
+  "affectees": [],
+  "carrier": 96541,
+  "carrier_name": "Small Dark Blood Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "rigCapacitorRechargeTimeBonusPostPercentPassive",
+  "effect_id": 13001,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13002_rigAfterburnerSpeedAmountPostPercentPassive": {
+  "affectees": [
+   439
+  ],
+  "carrier": 96587,
+  "carrier_name": "Small True Sansha Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "rigAfterburnerSpeedAmountPostPercentPassive",
+  "effect_id": 13002,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13003_rigAfterburnerOverloadAmountPostPercentPassive": {
+  "affectees": [
+   439
+  ],
+  "carrier": 96587,
+  "carrier_name": "Small True Sansha Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "rigAfterburnerOverloadAmountPostPercentPassive",
+  "effect_id": 13003,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13005_rigAfterburnerActivationCostPenaltyPostPercentPassive": {
+  "affectees": [
+   439
+  ],
+  "carrier": 96587,
+  "carrier_name": "Small True Sansha Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "rigAfterburnerActivationCostPenaltyPostPercentPassive",
+  "effect_id": 13005,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13006_sanshaRigSetBonusEffectmodAdd": {
+  "affectees": [],
+  "carrier": 96587,
+  "carrier_name": "Small True Sansha Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "sanshaRigSetBonusEffectmodAdd",
+  "effect_id": 13006,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13007_RigModifyWebResistancePostPercentPassive": {
+  "affectees": [],
+  "carrier": 96625,
+  "carrier_name": "Small Shadow Serpentis Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "RigModifyWebResistancePostPercentPassive",
+  "effect_id": 13007,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13008_serpentisRigSetBonusEffectmodAdd": {
+  "affectees": [],
+  "carrier": 96625,
+  "carrier_name": "Small Shadow Serpentis Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "serpentisRigSetBonusEffectmodAdd",
+  "effect_id": 13008,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13009_rigMaxTargetingRangePenaltyPostPercentPassive": {
+  "affectees": [],
+  "carrier": 96625,
+  "carrier_name": "Small Shadow Serpentis Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "rigMaxTargetingRangePenaltyPostPercentPassive",
+  "effect_id": 13009,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13010_rigBonusDroneDamagePostPercentPassive": {
+  "affectees": [],
+  "carrier": 96696,
+  "carrier_name": "Small Dread Guristas Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "rigBonusDroneDamagePostPercentPassive",
+  "effect_id": 13010,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13011_rigDroneControlRangePenaltyPassivePostPercent": {
+  "affectees": [],
+  "carrier": 96696,
+  "carrier_name": "Small Dread Guristas Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "rigDroneControlRangePenaltyPassivePostPercent",
+  "effect_id": 13011,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13012_guristasRigSetBonusEffectmodAdd": {
+  "affectees": [],
+  "carrier": 96696,
+  "carrier_name": "Small Dread Guristas Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "guristasRigSetBonusEffectmodAdd",
+  "effect_id": 13012,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13015_rigSignatureRadiusReductionBonusPostPercentPassive": {
+  "affectees": [],
+  "carrier": 96723,
+  "carrier_name": "Small Domination Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "rigSignatureRadiusReductionBonusPostPercentPassive",
+  "effect_id": 13015,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13016_angelRigSetBonusEffectmodAdd": {
+  "affectees": [],
+  "carrier": 96723,
+  "carrier_name": "Small Domination Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "angelRigSetBonusEffectmodAdd",
+  "effect_id": 13016,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13017_rigShieldArmorHullHitpointsPenaltyPostPercentPassive": {
+  "affectees": [],
+  "carrier": 96723,
+  "carrier_name": "Small Domination Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "rigShieldArmorHullHitpointsPenaltyPostPercentPassive",
+  "effect_id": 13017,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13020_rigMissileDamageBonusAllDamageTypesPostPercent": {
+  "affectees": [],
+  "carrier": 96139,
+  "carrier_name": "Small Caldari Navy Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "rigMissileDamageBonusAllDamageTypesPostPercent",
+  "effect_id": 13020,
+  "handler_only": false,
+  "how": "fitted-module",
   "pyfa_type": "'passive'",
   "unverified37": false
  },
@@ -5399,6 +6071,454 @@
   "effect_id": 13027,
   "handler_only": false,
   "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13042_eliteBonusGunshipLaserOptimal2": {
+  "affectees": [
+   450
+  ],
+  "carrier": 97793,
+  "carrier_name": "Herald",
+  "carriers": 1,
+  "category": 0,
+  "effect": "eliteBonusGunshipLaserOptimal2",
+  "effect_id": 13042,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13045_eliteBonusHeavyGunshipDroneControlRange2": {
+  "affectees": [],
+  "carrier": 97904,
+  "carrier_name": "Penitence",
+  "carriers": 1,
+  "category": 0,
+  "effect": "eliteBonusHeavyGunshipDroneControlRange2",
+  "effect_id": 13045,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13048_moduleAberrantOverdriveInjectorSystemActiveSpeedBurstEffect": {
+  "affectees": [],
+  "carrier": 97974,
+  "carrier_name": "'Vigilant' Vital Overdrive Injector System",
+  "carriers": 1,
+  "category": 1,
+  "effect": "moduleAberrantOverdriveInjectorSystemActiveSpeedBurstEffect",
+  "effect_id": 13048,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'active'",
+  "unverified37": false
+ },
+ "eff_13049_moduleAberrantShieldBoostAmplifierShieldBoosterBonusEffectAc": {
+  "affectees": [],
+  "carrier": 97975,
+  "carrier_name": "'Vigilant' Vital Shield Boost Amplifier",
+  "carriers": 1,
+  "category": 1,
+  "effect": "moduleAberrantShieldBoostAmplifierShieldBoosterBonusEffectActivation",
+  "effect_id": 13049,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'active'",
+  "unverified37": false
+ },
+ "eff_13050_moduleAberrantDroneNavigationComputerBonusEffectActivation": {
+  "affectees": [],
+  "carrier": 97976,
+  "carrier_name": "'Vigilant' Vital Drone Navigation Computer",
+  "carriers": 1,
+  "category": 1,
+  "effect": "moduleAberrantDroneNavigationComputerBonusEffectActivation",
+  "effect_id": 13050,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'active'",
+  "unverified37": false
+ },
+ "eff_13051_moduleAberrantCapRechargerBonusEffectActivationPostAssignmen": {
+  "affectees": [],
+  "carrier": 97982,
+  "carrier_name": "'Vigilant' Vital Cap Recharger",
+  "carriers": 1,
+  "category": 1,
+  "effect": "moduleAberrantCapRechargerBonusEffectActivationPostAssignment",
+  "effect_id": 13051,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'active'",
+  "unverified37": false
+ },
+ "eff_13053_eliteBonusGunshipArmorHitpoints2": {
+  "affectees": [],
+  "carrier": 11365,
+  "carrier_name": "Vengeance",
+  "carriers": 1,
+  "category": 0,
+  "effect": "eliteBonusGunshipArmorHitpoints2",
+  "effect_id": 13053,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13054_subsystemBonusGallenteCore3WeaponAndSensorResistance": {
+  "affectees": [],
+  "carrier": 45628,
+  "carrier_name": "Proteus Core - Electronic Efficiency Gate",
+  "carriers": 1,
+  "category": 0,
+  "effect": "subsystemBonusGallenteCore3WeaponAndSensorResistance",
+  "effect_id": 13054,
+  "handler_only": false,
+  "how": "subsystem",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13055_subsystemBonusCaldariCore3WeaponAndSensorResistance": {
+  "affectees": [],
+  "carrier": 45625,
+  "carrier_name": "Tengu Core - Electronic Efficiency Gate",
+  "carriers": 1,
+  "category": 0,
+  "effect": "subsystemBonusCaldariCore3WeaponAndSensorResistance",
+  "effect_id": 13055,
+  "handler_only": false,
+  "how": "subsystem",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13056_shipMissileKineticDamageCC3": {
+  "affectees": [
+   202
+  ],
+  "carrier": 11993,
+  "carrier_name": "Cerberus",
+  "carriers": 1,
+  "category": 0,
+  "effect": "shipMissileKineticDamageCC3",
+  "effect_id": 13056,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13057_boosterDirectionalScannerRangeBonusPassive": {
+  "affectees": [],
+  "carrier": 98134,
+  "carrier_name": "SARO Monitoring Booster",
+  "carriers": 1,
+  "category": 0,
+  "effect": "boosterDirectionalScannerRangeBonusPassive",
+  "effect_id": 13057,
+  "handler_only": false,
+  "how": "booster",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13058_boosterOverheatMicrowarpScramBenefitsPassive": {
+  "affectees": [],
+  "carrier": 98135,
+  "carrier_name": "SARO Pursuit Booster",
+  "carriers": 1,
+  "category": 0,
+  "effect": "boosterOverheatMicrowarpScramBenefitsPassive",
+  "effect_id": 13058,
+  "handler_only": false,
+  "how": "booster",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13070_synchronizerRigHybridWeaponDamageMultiplyPostMulPassive": {
+  "affectees": [
+   561
+  ],
+  "carrier": 95809,
+  "carrier_name": "Small Federation Navy Synchronizer",
+  "carriers": 6,
+  "category": 0,
+  "effect": "synchronizerRigHybridWeaponDamageMultiplyPostMulPassive",
+  "effect_id": 13070,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13071_synchronizerRigEnergyWeaponDamageMultiplyPostMulPassive": {
+  "affectees": [
+   450
+  ],
+  "carrier": 96130,
+  "carrier_name": "Small Imperial Navy Synchronizer",
+  "carriers": 9,
+  "category": 0,
+  "effect": "synchronizerRigEnergyWeaponDamageMultiplyPostMulPassive",
+  "effect_id": 13071,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13072_synchronizerRigProjectileWeaponDamageMultiplyPostMulPassive": {
+  "affectees": [
+   484
+  ],
+  "carrier": 96136,
+  "carrier_name": "Small Republic Fleet Synchronizer",
+  "carriers": 6,
+  "category": 0,
+  "effect": "synchronizerRigProjectileWeaponDamageMultiplyPostMulPassive",
+  "effect_id": 13072,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13073_synchronizerRigMissileDMGBonusPreMulPassive": {
+  "affectees": [],
+  "carrier": 96139,
+  "carrier_name": "Small Caldari Navy Synchronizer",
+  "carriers": 3,
+  "category": 0,
+  "effect": "synchronizerRigMissileDMGBonusPreMulPassive",
+  "effect_id": 13073,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13074_shipSmallMissileEMDmgCF": {
+  "affectees": [
+   266,
+   210
+  ],
+  "carrier": 11379,
+  "carrier_name": "Hawk",
+  "carriers": 1,
+  "category": 0,
+  "effect": "shipSmallMissileEMDmgCF",
+  "effect_id": 13074,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13075_shipSmallMissileExplosiveDmgCF": {
+  "affectees": [
+   266,
+   210
+  ],
+  "carrier": 11379,
+  "carrier_name": "Hawk",
+  "carriers": 1,
+  "category": 0,
+  "effect": "shipSmallMissileExplosiveDmgCF",
+  "effect_id": 13075,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13076_shipSmallMissileThermalDmgCF": {
+  "affectees": [
+   266,
+   210
+  ],
+  "carrier": 11379,
+  "carrier_name": "Hawk",
+  "carriers": 1,
+  "category": 0,
+  "effect": "shipSmallMissileThermalDmgCF",
+  "effect_id": 13076,
+  "handler_only": false,
+  "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13082_cryostormSetModuleModAddSetRigGroup": {
+  "affectees": [],
+  "carrier": 98707,
+  "carrier_name": "Cryonic Thermal Shield Hardener",
+  "carriers": 16,
+  "category": 0,
+  "effect": "cryostormSetModuleModAddSetRigGroup",
+  "effect_id": 13082,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'offline'",
+  "unverified37": false
+ },
+ "eff_13083_cryostormOverloadHardeningBonusPostPercent": {
+  "affectees": [],
+  "carrier": 98707,
+  "carrier_name": "Cryonic Thermal Shield Hardener",
+  "carriers": 2,
+  "category": 0,
+  "effect": "cryostormOverloadHardeningBonusPostPercent",
+  "effect_id": 13083,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13084_cryostormOverloadPainterBonusPostPercent": {
+  "affectees": [],
+  "carrier": 98709,
+  "carrier_name": "Cryonic Target Painter",
+  "carriers": 1,
+  "category": 0,
+  "effect": "cryostormOverloadPainterBonusPostPercent",
+  "effect_id": 13084,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13085_cryostormOverloadTrackingModuleBonusPostPercent": {
+  "affectees": [],
+  "carrier": 98710,
+  "carrier_name": "Cryonic Tracking Computer",
+  "carriers": 2,
+  "category": 0,
+  "effect": "cryostormOverloadTrackingModuleBonusPostPercent",
+  "effect_id": 13085,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13086_cryostormOverloadSensorModuleBonusPostPercent": {
+  "affectees": [],
+  "carrier": 98721,
+  "carrier_name": "Cryonic Sensor Booster",
+  "carriers": 1,
+  "category": 0,
+  "effect": "cryostormOverloadSensorModuleBonusPostPercent",
+  "effect_id": 13086,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13087_cryostormOverloadRangeBonusPostPercent": {
+  "affectees": [],
+  "carrier": 98712,
+  "carrier_name": "Cryonic Stasis Webifier",
+  "carriers": 1,
+  "category": 0,
+  "effect": "cryostormOverloadRangeBonusPostPercent",
+  "effect_id": 13087,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13088_cryostormOverloadSpeedFactorBonusPostPercent": {
+  "affectees": [],
+  "carrier": 98717,
+  "carrier_name": "Cryonic 10MN Afterburner",
+  "carriers": 2,
+  "category": 0,
+  "effect": "cryostormOverloadSpeedFactorBonusPostPercent",
+  "effect_id": 13088,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13089_cryostormOverloadArmorRepairBonusPostPercent": {
+  "affectees": [],
+  "carrier": 98713,
+  "carrier_name": "Cryonic Medium Armor Repairer",
+  "carriers": 2,
+  "category": 0,
+  "effect": "cryostormOverloadArmorRepairBonusPostPercent",
+  "effect_id": 13089,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13090_cryostormOverloadShieldBoostBonusPostPercent": {
+  "affectees": [],
+  "carrier": 98714,
+  "carrier_name": "Cryonic Medium Shield Booster",
+  "carriers": 3,
+  "category": 0,
+  "effect": "cryostormOverloadShieldBoostBonusPostPercent",
+  "effect_id": 13090,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13091_cryostormOverloadDurationBonusPostPercent": {
+  "affectees": [],
+  "carrier": 98716,
+  "carrier_name": "Cryonic Medium Capacitor Booster",
+  "carriers": 2,
+  "category": 0,
+  "effect": "cryostormOverloadDurationBonusPostPercent",
+  "effect_id": 13091,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13092_rigCryostormPerModuleBonusPostMulSetCount": {
+  "affectees": [],
+  "carrier": 98723,
+  "carrier_name": "Medium Cryonic Synchronizer",
+  "carriers": 4,
+  "category": 0,
+  "effect": "rigCryostormPerModuleBonusPostMulSetCount",
+  "effect_id": 13092,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13093_rigCryostormOverloadBonusModAddPerModule": {
+  "affectees": [],
+  "carrier": 98723,
+  "carrier_name": "Medium Cryonic Synchronizer",
+  "carriers": 4,
+  "category": 0,
+  "effect": "rigCryostormOverloadBonusModAddPerModule",
+  "effect_id": 13093,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13094_rigCryostormOverloadBonusModAddModuleGroups": {
+  "affectees": [],
+  "carrier": 98723,
+  "carrier_name": "Medium Cryonic Synchronizer",
+  "carriers": 4,
+  "category": 0,
+  "effect": "rigCryostormOverloadBonusModAddModuleGroups",
+  "effect_id": 13094,
+  "handler_only": false,
+  "how": "fitted-module",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_13095_rigCryostormHeatDamageBonusModAddModuleGroups": {
+  "affectees": [],
+  "carrier": 98725,
+  "carrier_name": "Kattar's Modified Medium Cryonic Synchronizer",
+  "carriers": 2,
+  "category": 0,
+  "effect": "rigCryostormHeatDamageBonusModAddModuleGroups",
+  "effect_id": 13095,
+  "handler_only": false,
+  "how": "fitted-module",
   "pyfa_type": "'passive'",
   "unverified37": false
  },
@@ -32879,6 +33999,19 @@
   "effect_id": 8279,
   "handler_only": false,
   "how": "ship",
+  "pyfa_type": "'passive'",
+  "unverified37": false
+ },
+ "eff_8291_afterburnerSpeedBoostBonusPassive": {
+  "affectees": [],
+  "carrier": 98244,
+  "carrier_name": "Wightstorm Cetana Booster I",
+  "carriers": 23,
+  "category": 0,
+  "effect": "afterburnerSpeedBoostBonusPassive",
+  "effect_id": 8291,
+  "handler_only": false,
+  "how": "booster",
   "pyfa_type": "'passive'",
   "unverified37": false
  },
