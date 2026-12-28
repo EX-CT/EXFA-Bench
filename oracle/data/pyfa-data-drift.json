@@ -3,18 +3,16 @@
   "description": "Known differences between Pyfa's bundled game data (eve.db) and the eve-sde-pipeline dataset, where the dataset follows CCP's current SDE on purpose. Oracle comparisons and fuzzers that use Pyfa as the reference should treat matching values as expected differences, not engine bugs. See docs/pyfa-data-drift.md.",
   "pyfa": {
     "version": "v2.71.0",
-    "commit": "1d9f72b",
-    "client_build": 3798390,
-    "sde_release_date": "2026-09-22T11:08:58Z"
+    "commit": "3cc02d7",
+    "client_build": 3798390
   },
   "dataset": {
     "sde_build": 3857798,
     "files": [
-      "dataset-3569502.json.gz",
-      "dataset-3569502-r2..r5.json.gz"
+      "dataset-3857798-r7.json.gz"
     ]
   },
-  "verified": "2026-10-03 against CCP SDE zips 3532181 and 3569502 (developers.eveonline.com), ESI /universe/types (server 3569502) and Pyfa eve.db + staticdata/fsd_built",
+  "verified": "2026-12-27: Pyfa v2.71.0 eve.db against dataset 3857798-r7 (oracle/tools/pyfa_drift.py)",
   "entries": [
     {
       "id": "t3c-max-subsystems",

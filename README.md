@@ -59,7 +59,7 @@ Two independent things are pinned:
   `oracle/pyfa_oracle.py`. They are committed; CI never runs Pyfa and Pyfa releases do not change them. They change only when
   someone deliberately regenerates them (see below).
 - **Dataset** — the suites run against the SDE release named by `SDE_TAG` in `.github/workflows/nightly.yml`
-  (currently `sde-3586130-r7`, from [EX-CT/EXFA-Data](https://github.com/EX-CT/EXFA-Data/releases)); locally, any
+  (currently `sde-3857798-r7`, from [EX-CT/EXFA-Data](https://github.com/EX-CT/EXFA-Data/releases)); locally, any
   `dataset-*.json.gz` via `EXFA_DATASET`. Fixtures that embed a build number (price snapshots, d22 warnings) follow the
   dataset's build, so a newer SDE does not make them stale.
 
