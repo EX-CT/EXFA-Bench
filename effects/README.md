@@ -46,7 +46,7 @@ Drones-skill modules.
 Per item, attribute A of the Pyfa dump is expected unless:
 
 - A is not a dataset attribute (Pyfa pseudo-attributes such as `armorRepair`);
-- `data_drift`: Pyfa's base value (data build 3532181) differs from the SDE 3569502 one for that type (mostly `radius`
+- `data_drift`: Pyfa's base value (data build 3798390) differs from the SDE 3569502 one for that type (mostly `radius`
   of non-ships, `remoteCapacitorImpedance`, Marauder `agility`); when the hull itself drifts, the case's metrics are
   dropped too (`excluded.values`);
 - `pyfa_internal`: Pyfa's nosferatu `capacitorNeed` (stored negative) and the command-burst `warfareBuffN`

@@ -5,6 +5,19 @@ Expected values always come from the Pyfa oracle (`oracle/pyfa_oracle.py`). Re-r
 pulling.
 
 ## Unreleased
+- Oracle moved from Pyfa v2.69.0 (data build 3532181) to **Pyfa v2.71.0** (`eve.db` data build 3798390) and the reference
+  dataset to `sde-3857798-r7`. All expected values that depend on Pyfa were regenerated; files without a value change
+  were left alone. Changes in the core suite:
+  - CCP data: Cerberus kinetic missile bonus (12 cases with cerberus / hel / thanatos fighters).
+  - Pyfa fixes, each backed by the SDE stackable flags: the Bastion Module's hull resistances are stacking-penalised
+    (kronos), cloak and Warp Core Stabilizer scan resolution penalties share one penalty group
+    (`e_fz_cloak_wcs_penalty_group_ninazu`), rigs and subsystems are processed before other modules, so the overheat
+    bonus no longer depends on where the subsystem is listed (`overheat_order_tengu`).
+- New core cases: `rsh_*` (Reactive Shield Hardener), `synchronizer_*` (faction synchronizer rigs),
+  `weather_darkness_overdrive_vagabond` (the darkness velocity bonus is stacking-penalised).
+- Effect suite: +81 cases for effects added by CCP since 3569502 (2459 cases). 13 cases use boosters that Pyfa has dropped
+  as expired; they keep their earlier expected values.
+- `ext/rpc` `type_attr_*` keep their expected values: Pyfa now adds a `cloneGradeRestriction` attribute of its own.
 - Contract 1.4.6: request normalisation is silent. `pending/state/*.expected.json` `warnings` -> `[]`
   (`modules[].state` still proves the correction); `tools/check_module_state.py` docstring updated.
 ## 1.10.0 (2026-10-03 12:30 CST, tag v1.10.0)

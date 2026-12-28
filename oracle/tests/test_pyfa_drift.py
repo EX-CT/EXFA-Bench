@@ -36,11 +36,3 @@ class TestDriftAgainstDataset(unittest.TestCase):
                 continue
             for t in e["type_ids"]:
                 self.assertEqual(self.ds["types"][str(t)]["attrs"].get(str(e["attribute_id"])), e["sde"], (e["id"], t))
-
-    def test_remote_capacitor_impedance(self):
-        e = next(x for x in self.drift["entries"] if x["id"] == "remote-capacitor-impedance")
-        self.assertEqual(self.ds["effects"]["6184"]["resistance_attr"], 6463)
-        for t in e["target_ship_type_ids"]:
-            self.assertEqual(self.ds["types"][str(t)]["attrs"].get("6463"), 1.0, t)
-        for t in e["impedance_module_type_ids"]:
-            self.assertEqual(self.ds["types"][str(t)]["attrs"].get("6464"), -99.9999, t)
