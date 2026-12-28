@@ -1,12 +1,12 @@
 {
  "schema": "no-regress/1",
- "note": "raised to Engine v0.2.3 native gate on sde-3670638-r7 (ext 246/246: +7 unit_sel_* cases)",
+ "note": "raised to Engine v0.2.4 native gate on sde-3857798-r7, expectations from Pyfa 2.71.0",
  "created": "2026-10-03T14:07:47+0800",
- "updated": "2026-11-08T05:58:58-0800",
+ "updated": "2026-12-27T20:12:03-0800",
  "suites": {
   "core": {
-   "passed": 339,
-   "total": 339,
+   "passed": 345,
+   "total": 345,
    "passed_ids": [
     "aoe_damp_track_cerberus",
     "aoe_ecm_vexor",
@@ -254,6 +254,9 @@
     "projfit_scythe_rtc_x2_on_rifter",
     "projfit_svipul_on_vexor",
     "reload_hyperion",
+    "rsh_and_rah_drake",
+    "rsh_em_thermal_raven",
+    "rsh_omni_raven",
     "skills0_apocalypse_navy",
     "skills0_cerberus",
     "skills0_damnation",
@@ -341,14 +344,17 @@
     "sustain_reload_omen_t2",
     "sustain_reload_typhoon_fleet_issue",
     "sustain_reload_vargur",
+    "synchronizer_caldari_caracal",
+    "synchronizer_republic_rupture",
     "weather_caustic_tengu",
+    "weather_darkness_overdrive_vagabond",
     "weather_darkness_rifter",
     "weather_electric_ishtar",
     "weather_infernal_cloud_filament_hyperion",
     "weather_infernal_hyperion",
     "weather_xenon_cerberus"
    ],
-   "ref": "54c67853830baffb082f9b71a92698e3d462ba0d"
+   "ref": "24718ac81eacca8dbc321ca4f279fb4e27711c92"
   },
   "ext": {
    "passed": 246,
@@ -601,7 +607,7 @@
     "val_slots_mid_low_rig",
     "val_turret_hardpoints"
    ],
-   "ref": "54c67853830baffb082f9b71a92698e3d462ba0d"
+   "ref": "24718ac81eacca8dbc321ca4f279fb4e27711c92"
   },
   "ext_rpc": {
    "passed": 54,
@@ -662,11 +668,11 @@
     "var_large_shield_extender_ii",
     "var_medium_armor_repairer_i"
    ],
-   "ref": "54c67853830baffb082f9b71a92698e3d462ba0d"
+   "ref": "24718ac81eacca8dbc321ca4f279fb4e27711c92"
   },
   "effects": {
-   "passed": 2378,
-   "total": 2378,
+   "passed": 2459,
+   "total": 2459,
    "passed_ids": [
     "eff_1001_eliteBonusGunshipCapRecharge2",
     "eff_1003_selfT2SmallLaserPulseDamageBonus",
@@ -1032,13 +1038,93 @@
     "eff_12908_shipBonusDroneHitpointsGD2",
     "eff_12916_moduleBonusBreacherPodDamageControl",
     "eff_12924_proximityDbuffTacticalDestroyerHPAddEffect",
+    "eff_12925_shipLargeLaserRangeBonusABC3",
+    "eff_12926_shipBonusArmorPlateMassGBC3",
+    "eff_12927_shipBonusLargeHybridTurretHybridFallOffGBC1",
+    "eff_12928_shipBonusMWDSignatureRadiusMBC3",
+    "eff_12932_shipRoleBonusAttackBattlecruiserLargeMissilePowerFittingBonu",
+    "eff_12933_shipRoleBonusAttackBattlecruiserLargeMissileCPUFittingBonus",
+    "eff_12934_shipBonusCruiseMissileAndTorpedoKineticCBC1",
     "eff_12940_capNeedBonusEffectLasersOnline",
+    "eff_12949_shipLaserDamagePirateAttackBattlecruiser",
+    "eff_12950_shipBloodRaiderEnergyNeutralizerNosferatuTransferAmountBonus",
+    "eff_12951_shipBloodRaiderEnergyNeutralizerNosferatuOptimalRangeBonusAB",
+    "eff_12963_rigSetAmarrNavyBonusModAddSetRigGroup",
+    "eff_12964_rigSetCaldariNavyBonusModAddSetRigGroup",
+    "eff_12965_rigSetGallenteNavyBonusModAddSetRigGroup",
+    "eff_12966_rigSetMinmatarFleetBonusModAddSetRigGroup",
+    "eff_12968_rigHybridWeaponDamageMultiplyPostPercent",
+    "eff_12969_gallenteRigSetBonusEffectmodAdd",
     "eff_12975_skillConduitPassengerBonusModAddPassive",
+    "eff_12978_rigDrawbackReductionModuleSet",
+    "eff_12980_rigEnergyWeaponDamageMultiplyPostPercent",
+    "eff_12981_rigProjectileWeaponDamageMultiplyPostPercent",
+    "eff_12982_amarrRigSetBonusEffectmodAdd",
+    "eff_12984_minmatarRigSetBonusEffectmodAdd",
+    "eff_12985_caldariRigSetBonusEffectmodAdd",
+    "eff_12989_rigSetDarkBloodBonusModAddSetRigGroup",
+    "eff_12990_rigSetTrueSanshaBonusModAddSetRigGroup",
+    "eff_12991_rigSetDreadGuristasBonusModAddSetRigGroup",
+    "eff_12992_rigSetShadowSerpentisBonusModAddSetRigGroup",
+    "eff_12993_rigSetDominationBonusModAddSetRigGroup",
+    "eff_12996_rigNosferatuNeutralizerDrainAmountBonusPostPercentPassive",
+    "eff_12997_rigNosferatuNeutralizerOverloadAmountBonusPostPercentPassive",
+    "eff_12998_rigNosferatuNeutralizerMaxRangeBonusPostPercentPassive",
+    "eff_12999_rigNosferatuNeutralizerFalloffRangeBonusPostPercentPassive",
+    "eff_13000_bloodRigSetBonusEffectmodAdd",
+    "eff_13001_rigCapacitorRechargeTimeBonusPostPercentPassive",
+    "eff_13002_rigAfterburnerSpeedAmountPostPercentPassive",
+    "eff_13003_rigAfterburnerOverloadAmountPostPercentPassive",
+    "eff_13005_rigAfterburnerActivationCostPenaltyPostPercentPassive",
+    "eff_13006_sanshaRigSetBonusEffectmodAdd",
+    "eff_13007_RigModifyWebResistancePostPercentPassive",
+    "eff_13008_serpentisRigSetBonusEffectmodAdd",
+    "eff_13009_rigMaxTargetingRangePenaltyPostPercentPassive",
+    "eff_13010_rigBonusDroneDamagePostPercentPassive",
+    "eff_13011_rigDroneControlRangePenaltyPassivePostPercent",
+    "eff_13012_guristasRigSetBonusEffectmodAdd",
+    "eff_13015_rigSignatureRadiusReductionBonusPostPercentPassive",
+    "eff_13016_angelRigSetBonusEffectmodAdd",
+    "eff_13017_rigShieldArmorHullHitpointsPenaltyPostPercentPassive",
+    "eff_13020_rigMissileDamageBonusAllDamageTypesPostPercent",
     "eff_13021_hybridDroneDamageMultiplierBonus",
     "eff_13024_eliteBonusGunshipHybridTracking1",
     "eff_13025_shipMissileDamageCF",
     "eff_13026_shipBonusDroneTrackingGF2",
     "eff_13027_shipMissileDamageAF",
+    "eff_13042_eliteBonusGunshipLaserOptimal2",
+    "eff_13045_eliteBonusHeavyGunshipDroneControlRange2",
+    "eff_13048_moduleAberrantOverdriveInjectorSystemActiveSpeedBurstEffect",
+    "eff_13049_moduleAberrantShieldBoostAmplifierShieldBoosterBonusEffectAc",
+    "eff_13050_moduleAberrantDroneNavigationComputerBonusEffectActivation",
+    "eff_13051_moduleAberrantCapRechargerBonusEffectActivationPostAssignmen",
+    "eff_13053_eliteBonusGunshipArmorHitpoints2",
+    "eff_13054_subsystemBonusGallenteCore3WeaponAndSensorResistance",
+    "eff_13055_subsystemBonusCaldariCore3WeaponAndSensorResistance",
+    "eff_13056_shipMissileKineticDamageCC3",
+    "eff_13057_boosterDirectionalScannerRangeBonusPassive",
+    "eff_13058_boosterOverheatMicrowarpScramBenefitsPassive",
+    "eff_13070_synchronizerRigHybridWeaponDamageMultiplyPostMulPassive",
+    "eff_13071_synchronizerRigEnergyWeaponDamageMultiplyPostMulPassive",
+    "eff_13072_synchronizerRigProjectileWeaponDamageMultiplyPostMulPassive",
+    "eff_13073_synchronizerRigMissileDMGBonusPreMulPassive",
+    "eff_13074_shipSmallMissileEMDmgCF",
+    "eff_13075_shipSmallMissileExplosiveDmgCF",
+    "eff_13076_shipSmallMissileThermalDmgCF",
+    "eff_13082_cryostormSetModuleModAddSetRigGroup",
+    "eff_13083_cryostormOverloadHardeningBonusPostPercent",
+    "eff_13084_cryostormOverloadPainterBonusPostPercent",
+    "eff_13085_cryostormOverloadTrackingModuleBonusPostPercent",
+    "eff_13086_cryostormOverloadSensorModuleBonusPostPercent",
+    "eff_13087_cryostormOverloadRangeBonusPostPercent",
+    "eff_13088_cryostormOverloadSpeedFactorBonusPostPercent",
+    "eff_13089_cryostormOverloadArmorRepairBonusPostPercent",
+    "eff_13090_cryostormOverloadShieldBoostBonusPostPercent",
+    "eff_13091_cryostormOverloadDurationBonusPostPercent",
+    "eff_13092_rigCryostormPerModuleBonusPostMulSetCount",
+    "eff_13093_rigCryostormOverloadBonusModAddPerModule",
+    "eff_13094_rigCryostormOverloadBonusModAddModuleGroups",
+    "eff_13095_rigCryostormHeatDamageBonusModAddModuleGroups",
     "eff_1318_ewSkillScanStrengthBonus",
     "eff_1360_ewSkillRsdCapNeedBonusSkillLevel",
     "eff_1361_ewSkillTdCapNeedBonusSkillLevel",
@@ -2984,6 +3070,7 @@
     "eff_8275_minmatarIndustrialBonusGasHoldCapacity",
     "eff_8278_industrialCommandBonusGeneralMiningHoldCapacity",
     "eff_8279_industrialCommandBonusShipHoldCapacity",
+    "eff_8291_afterburnerSpeedBoostBonusPassive",
     "eff_8294_industrialCommandBonusDroneOreMiningYield",
     "eff_8295_industrialCommandBonusDroneIceHarvestingCycleTime",
     "eff_8296_capitalIndustrialShipBonusDroneOreMiningYield",
@@ -3047,7 +3134,7 @@
     "eff_998_eliteBonusGunshipProjectileFalloff2",
     "eff_999_eliteBonusGunshipShieldBoost2"
    ],
-   "ref": "54c67853830baffb082f9b71a92698e3d462ba0d"
+   "ref": "24718ac81eacca8dbc321ca4f279fb4e27711c92"
   },
   "graphs": {
    "passed": 192,
@@ -3609,7 +3696,7 @@
     "variants_struct_1",
     "variants_struct_2"
    ],
-   "ref": "54c67853830baffb082f9b71a92698e3d462ba0d"
+   "ref": "24718ac81eacca8dbc321ca4f279fb4e27711c92"
   },
   "sde": {
    "passed": 18,
@@ -3634,7 +3721,7 @@
     "version_rpc_equals_cli",
     "version_rpc_fields"
    ],
-   "ref": "54c67853830baffb082f9b71a92698e3d462ba0d"
+   "ref": "24718ac81eacca8dbc321ca4f279fb4e27711c92"
   },
   "price_inject": {
    "passed": 32,
@@ -3673,7 +3760,7 @@
     "rpc_request_over_session",
     "rpc_session_isolated"
    ],
-   "ref": "54c67853830baffb082f9b71a92698e3d462ba0d"
+   "ref": "24718ac81eacca8dbc321ca4f279fb4e27711c92"
   }
  },
  "inventory": {
